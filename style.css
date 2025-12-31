@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: "segoe UI", Ariel, sans-serif;
+    background-color: #f9fafb;
+    color: #1f2933;
+    opacity: 0;
+    transition: opacity 1s ease-in;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+#head {
+    background-color: #2563eb;
+    padding: 10px 20px;
+    color: #ffffff;
+
+
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.profile-pic {
+    width: 140px;
+    height: 140px;
+    border-radius: 50px;
+    object-fit: cover;
+    border: 4px solid #2563eb;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #071e5e;
+}
+
+.socials a {
+    display: inline-block;
+    margin: 8px;
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.socials a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .card{
+        padding: 20px;
+    }
+    .profile-pic {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+#themeToggle {
+    margin-top: 15px;
+    padding: 8px 16px;
+    border: none;
+    border-bottom: 20px;
+    cursor: pointer;
+    background-color: #ffffff;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.dark-mode {
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+.dark-mode section {
+    background-color: #1f2933;
+    color: #e5e7eb;
+}
+
+.dark-mode footer {
+    background-color: #000000;
+}
+.dark-mode a {
+    color: #93c5fd;
+}
